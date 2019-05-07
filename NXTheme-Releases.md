@@ -1,5 +1,3 @@
-# **NXTheme Releases**
-
 Here you'll find a selection of my available NXTheme Releases 
 
 ### Chill Miku v1.1
